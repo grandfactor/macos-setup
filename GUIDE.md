@@ -3891,6 +3891,7 @@ Finder quality-of-life (see [chapter 4](#04-finder-dock--spotlight) for settings
 | **TextSniper** / built-in Live Text | $ / Free | OCR from any screen region. macOS Live Text does this in Preview and screenshots already; Shottr does it free. | — |
 | **Rocket** | Free | Slack-style `:emoji:` autocomplete everywhere. | `rocket` |
 | **Klack** / **Keyclick** | $ | Mechanical keyboard sounds. No reason, just fun. | `klack` |
+| [Klakk](https://tryklakk.com/en/download/#website-mac) | US$6.99 once + applicable tax | Preview 14 typing sounds in the browser. The three-day trial starts at first launch. Requires Input Monitoring. | `levindong2026/klakk/klakk` (developer tap) |
 
 ### Reading and reference
 
@@ -5904,6 +5905,7 @@ cask "qlvideo"
 #cask "1password-cli"
 #cask "keepassxc"
 #cask "alfred"
+#cask "levindong2026/klakk/klakk"  # typing sounds (developer tap)
 #cask "aldente"
 #cask "betterdisplay"
 #cask "lulu"
